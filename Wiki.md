@@ -10,12 +10,12 @@
 
 * forked from kartoza
 * upstream changes auto merged into this
-* sole purpose is for submitting PRs upstream to kartoza
 
 ## merge/feature/<jira #>
 
 * branched from develop
 * sitka specific changes cherry-picked from below
+* purpose is for submitting PRs upstream to kartoza
 
 ## sitkatech/qa
 
