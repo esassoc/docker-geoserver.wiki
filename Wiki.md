@@ -13,13 +13,13 @@
 
 ## merge/feature/<jira #>
 
-* branched from develop
+* purpose is for submitting PRs upstream from Sitka to kartoza
+* branched from Kartoza develop
 * sitka specific changes cherry-picked from below
-* purpose is for submitting PRs upstream to kartoza
 
 ## sitkatech/qa
 
-* branched from master
+* branched from Sitka's master
 * PRs from master merged once we have reviewed upstream changes
 * sitka specific changes merged from feature branches (see below)
 * qa image built on demand from this branch
