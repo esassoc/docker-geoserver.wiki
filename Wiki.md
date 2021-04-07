@@ -41,5 +41,10 @@
 # For Local Development
 ## For Kartoza
 
-* git remote add kartoza
-* 
+`
+git remote -v
+kartoza https://github.com/kartoza/docker-geoserver.git (fetch)
+kartoza https://github.com/kartoza/docker-geoserver.git (push)
+origin  https://github.com/sitkatech/docker-geoserver.git (fetch)
+origin  https://github.com/sitkatech/docker-geoserver.git (push)
+`
