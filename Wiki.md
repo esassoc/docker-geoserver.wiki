@@ -37,3 +37,9 @@
 * branched from sitkatech/qa
 * upstream and sitka features merged to this branch from sitkatech/qa
 * prod image built on demand from this branch
+
+# For Local Development
+## For Kartoza
+
+* git remote add kartoza
+* 
