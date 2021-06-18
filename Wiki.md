@@ -1,3 +1,9 @@
+# Usage Overview
+
+Sitkatech fork incorporates changes pushed upstream to enable Geoserver username / password to be supplied via Docker secrets, a new environment variable to set the max HTTP header size and a resource overlay for Tomcat to enable CORS support.
+
+Usage instructions are per kartoza with the exception that the Docker config still requires a custom entry point script if you want to force an update to the Geoserver user password on container initialization - see [Miradi Share](https://github.com/sitkatech/miradi-share/blob/fb40cb9f5b8a7c67252b197f77cb18c4846299e3/Build/docker/geoserver/scripts/sitka-entry-point.sh) for example.
+
 # Branching strategy
 
 ## master
