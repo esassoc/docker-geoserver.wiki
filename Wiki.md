@@ -10,12 +10,13 @@ Usage instructions are per kartoza with the exception that the Docker config sti
 
 * forked from kartoza
 * upstream changes auto merged into this
-* used as our base
+* ~~used as our base~~ (see comment on develop below)
 
 ## develop
 
 * forked from kartoza
 * upstream changes auto merged into this
+* as-of 03/23 now used as our base (see upstream discussion wrt kartoza release strategy - https://github.com/kartoza/docker-geoserver/discussions/500)
 
 ## merge/feature/<jira #>
 
@@ -25,8 +26,8 @@ Usage instructions are per kartoza with the exception that the Docker config sti
 
 ## sitkatech/qa
 
-* branched from Sitka's master
-* PRs from master merged once we have reviewed upstream changes
+* branched from Sitka's ~~master~~ develop
+* PRs from ~~master~~ develop merged once we have reviewed upstream changes
 * sitka specific changes merged from feature branches (see below)
 * qa image built on demand from this branch
 * merged to sitkatech/prod once testing complete
